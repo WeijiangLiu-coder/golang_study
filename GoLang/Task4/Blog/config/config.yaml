@@ -1,0 +1,11 @@
+DatabaseSettings:
+  DatabaseURI: "root:123456@tcp(127.0.0.1:3306)/go_database?parseTime=True&loc=Local"
+
+JwtSettings:
+  SecretKey: "2025"
+  ExpireHours: 24
+
+#系统配置
+SystemSettings:
+  Host: "0.0.0.0"
+  Port: 5001
